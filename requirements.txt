@@ -1,0 +1,8 @@
+pandas>=1.5.0
+numpy>=1.20.0
+matplotlib>=3.5.0
+cartopy>=0.21.0
+scipy>=1.9.0
+requests>=2.28.0
+mplcursors>=0.5.0
+
